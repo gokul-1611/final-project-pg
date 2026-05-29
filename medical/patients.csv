@@ -1,0 +1,25 @@
+Age,Gender,Family_History,Hemoglobin,Fetal_Hemoglobin,RDW_CV,Serum_Ferritin,BRCA1_Expression,p53_Mutation,Sweat_Chloride,Sickled_RBC_Percent,IL6_Level,Name,Prediction,Risk,User,Date,Email,Phone,Features
+54.0,1,1.0,6.0,7.52,9.25,7.55,6.25,1.0,6.7,53.13,62.3,hjgrg,2,45.5,,,,,
+45.0,1,1.0,5.55,7.25,8.33,7.55,8.25,1.0,7.25,9.52,5.55,gokul,3,37.5,,,,,
+18.0,1,1.0,6.5,60.2,9.2,9.2,5.2,1.0,6.0,10.0,53.7,goklu,2,44.66666666666666,,2026-03-14 10:52,,,
+20.0,1,0.0,9.0,13.5,16.3,55.0,59.7,0.0,60.3,52.9,53.5,raj,3,41.66666666666667,,2026-03-14 11:18,,,
+23.0,1,0.0,9.0,56.0,16.0,6.0,56.0,1.0,45.0,46.0,53.0,kumar,3,42.0,,2026-03-14 12:21:18.047468,,,
+23.0,1,0.0,5.9,52.0,8.5,56.23,63.23,0.0,13.53,56.0,53.0,raj,2,44.0,,2026-03-16 11:53:14.426069,,,
+20.0,1,1.0,9.0,56.0,16.0,14.0,16.0,1.0,15.0,63.0,16.0,hjgrg,2,40.0,,2026-03-17 12:14:59.870270,,,
+23.0,1,1.0,7.44,13.67,13.67,53.63,0.36,0.0,45.35,0.62,6.09,gokul,0,97.0,,2026-03-17 12:24:21.241784,,,
+20.0,1,1.0,7.0,56.0,52.0,52.0,13.6,1.0,63.0,56.0,13.6,gokul,3,43.0,,2026-03-20 12:22:54.796971,,,
+20.0,1,1.0,9.0,56.0,56.0,60.0,35.0,1.0,32.0,63.0,53.23,arun,2,48.0,,2026-03-21 17:47:24.294183,,,
+35.0,Male,,,,,,,,,,,Gokul Nath B,Breast Cancer,79.5,,2026-04-08 12:24:33,aksharaakshara170@gmail.com,9952504081.0,
+35.0,Male,,,,,,,,,,,Gokul Nath B,Breast Cancer,75.0,,2026-04-08 12:48:57,,,
+35.0,Male,,,,,,,,,,,gokul,Breast Cancer,75.0,,2026-04-09 10:33:04,gokulboomi7@gmail.com,,
+35.0,Male,,,,,,,,,,,gok,Breast Cancer,75.0,,2026-04-09 10:37:28,gokulboomi7@gmail.com,,
+35.0,Male,,,,,,,,,,,mono,Breast Cancer,75.0,,2026-04-09 11:29:55,,919042252889.0,
+35.0,Male,,,,,,,,,,,gokul,Breast Cancer,75.0,,2026-04-09 12:55:19,,919042252889.0,"{""Age"": 35, ""Gender"": 1, ""Family_History"": 0, ""Hemoglobin"": 12.5, ""Fetal_Hemoglobin"": 1.0, ""RDW_CV"": 13.5, ""Serum_Ferritin"": 100.0, ""BRCA1_Expression"": 1.0, ""p53_Mutation"": 0, ""CFTR_Mutation"": 0, ""Sweat_Chloride"": 30.0, ""Sickled_RBC_Percent"": 0.0, ""IL6_Level"": 2.0}"
+35.0,Male,,,,,,,,,,,gokul,Breast Cancer,75.0,,2026-04-09 12:55:52,,919042252889.0,"{""Age"": 35, ""Gender"": 1, ""Family_History"": 0, ""Hemoglobin"": 12.5, ""Fetal_Hemoglobin"": 1.0, ""RDW_CV"": 13.5, ""Serum_Ferritin"": 100.0, ""BRCA1_Expression"": 1.0, ""p53_Mutation"": 0, ""CFTR_Mutation"": 0, ""Sweat_Chloride"": 30.0, ""Sickled_RBC_Percent"": 0.0, ""IL6_Level"": 2.0}"
+35.0,Male,,,,,,,,,,,gokul,Breast Cancer,75.0,,2026-04-09 12:57:04,,919042252889.0,"{""Age"": 35, ""Gender"": 1, ""Family_History"": 0, ""Hemoglobin"": 12.5, ""Fetal_Hemoglobin"": 1.0, ""RDW_CV"": 13.5, ""Serum_Ferritin"": 100.0, ""BRCA1_Expression"": 1.0, ""p53_Mutation"": 0, ""CFTR_Mutation"": 0, ""Sweat_Chloride"": 30.0, ""Sickled_RBC_Percent"": 0.0, ""IL6_Level"": 2.0}"
+35.0,Male,,,,,,,,,,,arun,Thalassemia,98.0,,2026-04-09 14:07:41,abc@gmail.com,3625147896.0,"{""Age"": 35, ""Gender"": 1, ""Family_History"": 0, ""Hemoglobin"": 7.44, ""Fetal_Hemoglobin"": 13.14, ""RDW_CV"": 13.67, ""Serum_Ferritin"": 53.63, ""BRCA1_Expression"": 0.36, ""p53_Mutation"": 0, ""CFTR_Mutation"": 0, ""Sweat_Chloride"": 45.37, ""Sickled_RBC_Percent"": 0.62, ""IL6_Level"": 6.09}"
+35.0,Male,,,,,,,,,,,arun,Thalassemia,65.0,,2026-04-09 14:16:45,,,"{""Age"": 35, ""Gender"": 1, ""Family_History"": 0, ""Hemoglobin"": 7.35, ""Fetal_Hemoglobin"": 15.44, ""RDW_CV"": 18.25, ""Serum_Ferritin"": 53.63, ""BRCA1_Expression"": 0.36, ""p53_Mutation"": 0, ""CFTR_Mutation"": 0, ""Sweat_Chloride"": 38.42, ""Sickled_RBC_Percent"": 1.05, ""IL6_Level"": 2.15}"
+35.0,Male,,,,,,,,,,,arun,Thalassemia,99.5,,2026-04-09 14:20:17,,,"{""Age"": 35, ""Gender"": 1, ""Family_History"": 0, ""Hemoglobin"": 8.35, ""Fetal_Hemoglobin"": 10.61, ""RDW_CV"": 17.33, ""Serum_Ferritin"": 55.11, ""BRCA1_Expression"": 0.27, ""p53_Mutation"": 0, ""CFTR_Mutation"": 0, ""Sweat_Chloride"": 39.07, ""Sickled_RBC_Percent"": 0.94, ""IL6_Level"": 4.44}"
+35.0,Male,,,,,,,,,,,rama,Hemophilia,73.0,,2026-04-09 14:54:03,abc@gmail.com,,"{""Age"": 35, ""Gender"": 1, ""Family_History"": 0, ""Hemoglobin"": 14.28, ""Fetal_Hemoglobin"": 5.73, ""RDW_CV"": 11.92, ""Serum_Ferritin"": 97.53, ""BRCA1_Expression"": 0.25, ""p53_Mutation"": 0, ""Sweat_Chloride"": 32.65, ""Sickled_RBC_Percent"": 2.09, ""IL6_Level"": 8.28}"
+35.0,Male,,,,,,,,,,,gok,Breast Cancer,75.0,,2026-04-09 15:07:49,,,"{""Age"": 35, ""Gender"": 1, ""Family_History"": 0, ""Hemoglobin"": 12.5, ""Fetal_Hemoglobin"": 1.0, ""RDW_CV"": 13.5, ""Serum_Ferritin"": 100.0, ""BRCA1_Expression"": 1.0, ""p53_Mutation"": 0, ""Sweat_Chloride"": 30.0, ""Sickled_RBC_Percent"": 0.0, ""IL6_Level"": 2.0}"
+35.0,Male,,,,,,,,,,,gokul,Breast Cancer,75.0,,2026-04-10 10:57:06,gokulboomi7@gmail.com,N/A,"{""Age"": 35, ""Gender"": 1, ""Family_History"": 0, ""Hemoglobin"": 12.5, ""Fetal_Hemoglobin"": 1.0, ""RDW_CV"": 13.5, ""Serum_Ferritin"": 100.0, ""BRCA1_Expression"": 1.0, ""p53_Mutation"": 0, ""Sweat_Chloride"": 30.0, ""Sickled_RBC_Percent"": 0.0, ""IL6_Level"": 2.0}"
